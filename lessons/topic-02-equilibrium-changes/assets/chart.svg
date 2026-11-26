@@ -1,0 +1,683 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="776.612292pt" height="370.524688pt" viewBox="0 0 776.612292 370.524688" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-20T16:35:03.807357</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 370.524688 
+L 776.612292 370.524688 
+L 776.612292 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 35.995625 333.945 
+L 380.912292 333.945 
+L 380.912292 23.52 
+L 35.995625 23.52 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="m808ddf7461" d="M 0 3 
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
+C 2.683901 1.55874 3 0.795609 3 0 
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
+C 1.55874 -2.683901 0.795609 -3 0 -3 
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 
+C -2.683901 -1.55874 -3 -0.795609 -3 0 
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 
+C -1.55874 2.683901 -0.795609 3 0 3 
+z
+" style="stroke: #222222"/>
+    </defs>
+    <g clip-path="url(#p9fa6956ef2)">
+     <use xlink:href="#m808ddf7461" x="224.131989" y="190.671923" style="fill: #222222; stroke: #222222"/>
+     <use xlink:href="#m808ddf7461" x="271.16608" y="154.853654" style="fill: #222222; stroke: #222222"/>
+    </g>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 35.995625 333.945 
+L 35.995625 23.52 
+" clip-path="url(#p9fa6956ef2)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.15; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2">
+      <defs>
+       <path id="maf49adff77" d="M 0 0 
+L 0 3.5 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#maf49adff77" x="35.995625" y="333.945" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 8px; font-family: 'Songti SC'; text-anchor: middle" x="35.995625" y="347.825" transform="rotate(-0 35.995625 347.825)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 98.707746 333.945 
+L 98.707746 23.52 
+" clip-path="url(#p9fa6956ef2)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.15; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#maf49adff77" x="98.707746" y="333.945" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 8px; font-family: 'Songti SC'; text-anchor: middle" x="98.707746" y="347.825" transform="rotate(-0 98.707746 347.825)">2</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 161.419867 333.945 
+L 161.419867 23.52 
+" clip-path="url(#p9fa6956ef2)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.15; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#maf49adff77" x="161.419867" y="333.945" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 8px; font-family: 'Songti SC'; text-anchor: middle" x="161.419867" y="347.825" transform="rotate(-0 161.419867 347.825)">4</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 224.131989 333.945 
+L 224.131989 23.52 
+" clip-path="url(#p9fa6956ef2)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.15; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#maf49adff77" x="224.131989" y="333.945" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 8px; font-family: 'Songti SC'; text-anchor: middle" x="224.131989" y="347.825" transform="rotate(-0 224.131989 347.825)">6</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 286.84411 333.945 
+L 286.84411 23.52 
+" clip-path="url(#p9fa6956ef2)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.15; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#maf49adff77" x="286.84411" y="333.945" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 8px; font-family: 'Songti SC'; text-anchor: middle" x="286.84411" y="347.825" transform="rotate(-0 286.84411 347.825)">8</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 349.556231 333.945 
+L 349.556231 23.52 
+" clip-path="url(#p9fa6956ef2)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.15; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#maf49adff77" x="349.556231" y="333.945" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 8px; font-family: 'Songti SC'; text-anchor: middle" x="349.556231" y="347.825" transform="rotate(-0 349.556231 347.825)">10</text>
+     </g>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 10px; font-family: 'Songti SC'; text-anchor: middle" x="208.453958" y="361.545" transform="rotate(-0 208.453958 361.545)">數量 Q（件／日）</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_13">
+      <path d="M 35.995625 333.945 
+L 380.912292 333.945 
+" clip-path="url(#p9fa6956ef2)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.15; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_14">
+      <defs>
+       <path id="m6fb498d033" d="M 0 0 
+L -3.5 0 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m6fb498d033" x="35.995625" y="333.945" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 8px; font-family: 'Songti SC'; text-anchor: end" x="28.995625" y="337.385" transform="rotate(-0 28.995625 337.385)">0</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_15">
+      <path d="M 35.995625 286.187308 
+L 380.912292 286.187308 
+" clip-path="url(#p9fa6956ef2)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.15; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#m6fb498d033" x="35.995625" y="286.187308" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 8px; font-family: 'Songti SC'; text-anchor: end" x="28.995625" y="289.627308" transform="rotate(-0 28.995625 289.627308)">2</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_17">
+      <path d="M 35.995625 238.429615 
+L 380.912292 238.429615 
+" clip-path="url(#p9fa6956ef2)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.15; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#m6fb498d033" x="35.995625" y="238.429615" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 8px; font-family: 'Songti SC'; text-anchor: end" x="28.995625" y="241.869615" transform="rotate(-0 28.995625 241.869615)">4</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_19">
+      <path d="M 35.995625 190.671923 
+L 380.912292 190.671923 
+" clip-path="url(#p9fa6956ef2)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.15; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_20">
+      <g>
+       <use xlink:href="#m6fb498d033" x="35.995625" y="190.671923" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 8px; font-family: 'Songti SC'; text-anchor: end" x="28.995625" y="194.111923" transform="rotate(-0 28.995625 194.111923)">6</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_21">
+      <path d="M 35.995625 142.914231 
+L 380.912292 142.914231 
+" clip-path="url(#p9fa6956ef2)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.15; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_22">
+      <g>
+       <use xlink:href="#m6fb498d033" x="35.995625" y="142.914231" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="font-size: 8px; font-family: 'Songti SC'; text-anchor: end" x="28.995625" y="146.354231" transform="rotate(-0 28.995625 146.354231)">8</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_23">
+      <path d="M 35.995625 95.156538 
+L 380.912292 95.156538 
+" clip-path="url(#p9fa6956ef2)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.15; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_24">
+      <g>
+       <use xlink:href="#m6fb498d033" x="35.995625" y="95.156538" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <text style="font-size: 8px; font-family: 'Songti SC'; text-anchor: end" x="28.995625" y="98.596538" transform="rotate(-0 28.995625 98.596538)">10</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_25">
+      <path d="M 35.995625 47.398846 
+L 380.912292 47.398846 
+" clip-path="url(#p9fa6956ef2)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.15; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_26">
+      <g>
+       <use xlink:href="#m6fb498d033" x="35.995625" y="47.398846" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_14">
+      <text style="font-size: 8px; font-family: 'Songti SC'; text-anchor: end" x="28.995625" y="50.838846" transform="rotate(-0 28.995625 50.838846)">12</text>
+     </g>
+    </g>
+    <g id="text_15">
+     <text style="font-size: 10px; font-family: 'Songti SC'; text-anchor: middle" x="15.8" y="178.7325" transform="rotate(-90 15.8 178.7325)">價格 P（元／件）</text>
+    </g>
+   </g>
+   <g id="line2d_27">
+    <path d="M 35.995625 47.398846 
+L 349.556231 286.187308 
+L 349.556231 286.187308 
+" clip-path="url(#p9fa6956ef2)" style="fill: none; stroke: #1e6e9c; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_28">
+    <path d="M 66.509766 -1 
+L 349.556231 214.550769 
+L 349.556231 214.550769 
+" clip-path="url(#p9fa6956ef2)" style="fill: none; stroke: #1a8b71; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_29">
+    <path d="M 35.995625 333.945 
+L 349.556231 95.156538 
+L 349.556231 95.156538 
+" clip-path="url(#p9fa6956ef2)" style="fill: none; stroke: #c05731; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 35.995625 333.945 
+L 35.995625 23.52 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 380.912292 333.945 
+L 380.912292 23.52 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 35.995625 333.945 
+L 380.912292 333.945 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 35.995625 23.52 
+L 380.912292 23.52 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 10px; font-family: 'Songti SC'; text-anchor: start" x="205.318352" y="207.387115" transform="rotate(-0 205.318352 207.387115)">E0</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 10px; font-family: 'Songti SC'; text-anchor: start" x="277.437292" y="147.69" transform="rotate(-0 277.437292 147.69)">E1</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 12px; font-family: 'Songti SC'; text-anchor: middle" x="208.453958" y="17.52" transform="rotate(-0 208.453958 17.52)">需求增加，供應不變</text>
+   </g>
+   <g id="legend_1">
+    <g id="patch_7">
+     <path d="M 329.512292 76.52 
+L 373.912292 76.52 
+Q 375.912292 76.52 375.912292 74.52 
+L 375.912292 30.52 
+Q 375.912292 28.52 373.912292 28.52 
+L 329.512292 28.52 
+Q 327.512292 28.52 327.512292 30.52 
+L 327.512292 74.52 
+Q 327.512292 76.52 329.512292 76.52 
+z
+" style="fill: #ffffff; opacity: 0.8; stroke: #cccccc; stroke-linejoin: miter"/>
+    </g>
+    <g id="line2d_30">
+     <path d="M 331.512292 37.62 
+L 341.512292 37.62 
+L 351.512292 37.62 
+" style="fill: none; stroke: #1e6e9c; stroke-width: 1.5; stroke-linecap: square"/>
+    </g>
+    <g id="text_19">
+     <text style="font-size: 10px; font-family: 'Songti SC'; text-anchor: start" x="359.512292" y="41.12" transform="rotate(-0 359.512292 41.12)">D0</text>
+    </g>
+    <g id="line2d_31">
+     <path d="M 331.512292 52.62 
+L 341.512292 52.62 
+L 351.512292 52.62 
+" style="fill: none; stroke: #1a8b71; stroke-width: 1.5; stroke-linecap: square"/>
+    </g>
+    <g id="text_20">
+     <text style="font-size: 10px; font-family: 'Songti SC'; text-anchor: start" x="359.512292" y="56.12" transform="rotate(-0 359.512292 56.12)">D1</text>
+    </g>
+    <g id="line2d_32">
+     <path d="M 331.512292 67.62 
+L 341.512292 67.62 
+L 351.512292 67.62 
+" style="fill: none; stroke: #c05731; stroke-width: 1.5; stroke-linecap: square"/>
+    </g>
+    <g id="text_21">
+     <text style="font-size: 10px; font-family: 'Songti SC'; text-anchor: start" x="359.512292" y="71.12" transform="rotate(-0 359.512292 71.12)">S</text>
+    </g>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_8">
+    <path d="M 424.495625 333.945 
+L 769.412292 333.945 
+L 769.412292 23.52 
+L 424.495625 23.52 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="PathCollection_2">
+    <g clip-path="url(#p3e0b45f0cc)">
+     <use xlink:href="#m808ddf7461" x="612.631989" y="190.671923" style="fill: #222222; stroke: #222222"/>
+     <use xlink:href="#m808ddf7461" x="565.597898" y="154.853654" style="fill: #222222; stroke: #222222"/>
+    </g>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_7">
+     <g id="line2d_33">
+      <path d="M 424.495625 333.945 
+L 424.495625 23.52 
+" clip-path="url(#p3e0b45f0cc)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.15; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_34">
+      <g>
+       <use xlink:href="#maf49adff77" x="424.495625" y="333.945" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_22">
+      <text style="font-size: 8px; font-family: 'Songti SC'; text-anchor: middle" x="424.495625" y="347.825" transform="rotate(-0 424.495625 347.825)">0</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_35">
+      <path d="M 487.207746 333.945 
+L 487.207746 23.52 
+" clip-path="url(#p3e0b45f0cc)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.15; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_36">
+      <g>
+       <use xlink:href="#maf49adff77" x="487.207746" y="333.945" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_23">
+      <text style="font-size: 8px; font-family: 'Songti SC'; text-anchor: middle" x="487.207746" y="347.825" transform="rotate(-0 487.207746 347.825)">2</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_37">
+      <path d="M 549.919867 333.945 
+L 549.919867 23.52 
+" clip-path="url(#p3e0b45f0cc)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.15; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_38">
+      <g>
+       <use xlink:href="#maf49adff77" x="549.919867" y="333.945" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_24">
+      <text style="font-size: 8px; font-family: 'Songti SC'; text-anchor: middle" x="549.919867" y="347.825" transform="rotate(-0 549.919867 347.825)">4</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_39">
+      <path d="M 612.631989 333.945 
+L 612.631989 23.52 
+" clip-path="url(#p3e0b45f0cc)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.15; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_40">
+      <g>
+       <use xlink:href="#maf49adff77" x="612.631989" y="333.945" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_25">
+      <text style="font-size: 8px; font-family: 'Songti SC'; text-anchor: middle" x="612.631989" y="347.825" transform="rotate(-0 612.631989 347.825)">6</text>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_41">
+      <path d="M 675.34411 333.945 
+L 675.34411 23.52 
+" clip-path="url(#p3e0b45f0cc)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.15; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_42">
+      <g>
+       <use xlink:href="#maf49adff77" x="675.34411" y="333.945" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_26">
+      <text style="font-size: 8px; font-family: 'Songti SC'; text-anchor: middle" x="675.34411" y="347.825" transform="rotate(-0 675.34411 347.825)">8</text>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_43">
+      <path d="M 738.056231 333.945 
+L 738.056231 23.52 
+" clip-path="url(#p3e0b45f0cc)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.15; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_44">
+      <g>
+       <use xlink:href="#maf49adff77" x="738.056231" y="333.945" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_27">
+      <text style="font-size: 8px; font-family: 'Songti SC'; text-anchor: middle" x="738.056231" y="347.825" transform="rotate(-0 738.056231 347.825)">10</text>
+     </g>
+    </g>
+    <g id="text_28">
+     <text style="font-size: 10px; font-family: 'Songti SC'; text-anchor: middle" x="596.953958" y="361.545" transform="rotate(-0 596.953958 361.545)">數量 Q（件／日）</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_8">
+     <g id="line2d_45">
+      <path d="M 424.495625 333.945 
+L 769.412292 333.945 
+" clip-path="url(#p3e0b45f0cc)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.15; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_46">
+      <g>
+       <use xlink:href="#m6fb498d033" x="424.495625" y="333.945" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_29">
+      <text style="font-size: 8px; font-family: 'Songti SC'; text-anchor: end" x="417.495625" y="337.385" transform="rotate(-0 417.495625 337.385)">0</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_47">
+      <path d="M 424.495625 286.187308 
+L 769.412292 286.187308 
+" clip-path="url(#p3e0b45f0cc)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.15; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_48">
+      <g>
+       <use xlink:href="#m6fb498d033" x="424.495625" y="286.187308" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_30">
+      <text style="font-size: 8px; font-family: 'Songti SC'; text-anchor: end" x="417.495625" y="289.627308" transform="rotate(-0 417.495625 289.627308)">2</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_49">
+      <path d="M 424.495625 238.429615 
+L 769.412292 238.429615 
+" clip-path="url(#p3e0b45f0cc)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.15; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_50">
+      <g>
+       <use xlink:href="#m6fb498d033" x="424.495625" y="238.429615" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_31">
+      <text style="font-size: 8px; font-family: 'Songti SC'; text-anchor: end" x="417.495625" y="241.869615" transform="rotate(-0 417.495625 241.869615)">4</text>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_51">
+      <path d="M 424.495625 190.671923 
+L 769.412292 190.671923 
+" clip-path="url(#p3e0b45f0cc)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.15; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_52">
+      <g>
+       <use xlink:href="#m6fb498d033" x="424.495625" y="190.671923" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_32">
+      <text style="font-size: 8px; font-family: 'Songti SC'; text-anchor: end" x="417.495625" y="194.111923" transform="rotate(-0 417.495625 194.111923)">6</text>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_53">
+      <path d="M 424.495625 142.914231 
+L 769.412292 142.914231 
+" clip-path="url(#p3e0b45f0cc)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.15; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_54">
+      <g>
+       <use xlink:href="#m6fb498d033" x="424.495625" y="142.914231" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_33">
+      <text style="font-size: 8px; font-family: 'Songti SC'; text-anchor: end" x="417.495625" y="146.354231" transform="rotate(-0 417.495625 146.354231)">8</text>
+     </g>
+    </g>
+    <g id="ytick_13">
+     <g id="line2d_55">
+      <path d="M 424.495625 95.156538 
+L 769.412292 95.156538 
+" clip-path="url(#p3e0b45f0cc)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.15; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_56">
+      <g>
+       <use xlink:href="#m6fb498d033" x="424.495625" y="95.156538" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_34">
+      <text style="font-size: 8px; font-family: 'Songti SC'; text-anchor: end" x="417.495625" y="98.596538" transform="rotate(-0 417.495625 98.596538)">10</text>
+     </g>
+    </g>
+    <g id="ytick_14">
+     <g id="line2d_57">
+      <path d="M 424.495625 47.398846 
+L 769.412292 47.398846 
+" clip-path="url(#p3e0b45f0cc)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.15; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_58">
+      <g>
+       <use xlink:href="#m6fb498d033" x="424.495625" y="47.398846" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_35">
+      <text style="font-size: 8px; font-family: 'Songti SC'; text-anchor: end" x="417.495625" y="50.838846" transform="rotate(-0 417.495625 50.838846)">12</text>
+     </g>
+    </g>
+    <g id="text_36">
+     <text style="font-size: 10px; font-family: 'Songti SC'; text-anchor: middle" x="404.3" y="178.7325" transform="rotate(-90 404.3 178.7325)">價格 P（元／件）</text>
+    </g>
+   </g>
+   <g id="line2d_59">
+    <path d="M 424.495625 47.398846 
+L 738.056231 286.187308 
+L 738.056231 286.187308 
+" clip-path="url(#p3e0b45f0cc)" style="fill: none; stroke: #1e6e9c; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_60">
+    <path d="M 424.495625 333.945 
+L 738.056231 95.156538 
+L 738.056231 95.156538 
+" clip-path="url(#p3e0b45f0cc)" style="fill: none; stroke: #c05731; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_61">
+    <path d="M 424.495625 262.308462 
+L 738.056231 23.52 
+L 738.056231 23.52 
+" clip-path="url(#p3e0b45f0cc)" style="fill: none; stroke: #9b478a; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 424.495625 333.945 
+L 424.495625 23.52 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 769.412292 333.945 
+L 769.412292 23.52 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 424.495625 333.945 
+L 769.412292 333.945 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 424.495625 23.52 
+L 769.412292 23.52 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 10px; font-family: 'Songti SC'; text-anchor: start" x="618.903201" y="204.999231" transform="rotate(-0 618.903201 204.999231)">E0</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 10px; font-family: 'Songti SC'; text-anchor: start" x="543.648655" y="147.69" transform="rotate(-0 543.648655 147.69)">E1</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 12px; font-family: 'Songti SC'; text-anchor: middle" x="596.953958" y="17.52" transform="rotate(-0 596.953958 17.52)">供應減少，需求不變</text>
+   </g>
+   <g id="legend_2">
+    <g id="patch_13">
+     <path d="M 720.951354 202.7325 
+L 762.412292 202.7325 
+Q 764.412292 202.7325 764.412292 200.7325 
+L 764.412292 156.7325 
+Q 764.412292 154.7325 762.412292 154.7325 
+L 720.951354 154.7325 
+Q 718.951354 154.7325 718.951354 156.7325 
+L 718.951354 200.7325 
+Q 718.951354 202.7325 720.951354 202.7325 
+z
+" style="fill: #ffffff; opacity: 0.8; stroke: #cccccc; stroke-linejoin: miter"/>
+    </g>
+    <g id="line2d_62">
+     <path d="M 722.951354 163.8325 
+L 732.951354 163.8325 
+L 742.951354 163.8325 
+" style="fill: none; stroke: #1e6e9c; stroke-width: 1.5; stroke-linecap: square"/>
+    </g>
+    <g id="text_40">
+     <text style="font-size: 10px; font-family: 'Songti SC'; text-anchor: start" x="750.951354" y="167.3325" transform="rotate(-0 750.951354 167.3325)">D</text>
+    </g>
+    <g id="line2d_63">
+     <path d="M 722.951354 178.8325 
+L 732.951354 178.8325 
+L 742.951354 178.8325 
+" style="fill: none; stroke: #c05731; stroke-width: 1.5; stroke-linecap: square"/>
+    </g>
+    <g id="text_41">
+     <text style="font-size: 10px; font-family: 'Songti SC'; text-anchor: start" x="750.951354" y="182.3325" transform="rotate(-0 750.951354 182.3325)">S0</text>
+    </g>
+    <g id="line2d_64">
+     <path d="M 722.951354 193.8325 
+L 732.951354 193.8325 
+L 742.951354 193.8325 
+" style="fill: none; stroke: #9b478a; stroke-width: 1.5; stroke-linecap: square"/>
+    </g>
+    <g id="text_42">
+     <text style="font-size: 10px; font-family: 'Songti SC'; text-anchor: start" x="750.951354" y="197.3325" transform="rotate(-0 750.951354 197.3325)">S1</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p9fa6956ef2">
+   <rect x="35.995625" y="23.52" width="344.916667" height="310.425"/>
+  </clipPath>
+  <clipPath id="p3e0b45f0cc">
+   <rect x="424.495625" y="23.52" width="344.916667" height="310.425"/>
+  </clipPath>
+ </defs>
+</svg>

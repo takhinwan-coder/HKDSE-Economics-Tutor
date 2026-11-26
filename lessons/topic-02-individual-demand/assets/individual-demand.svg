@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500" role="img" aria-labelledby="title description">
+  <title id="title">個別需求曲線：飲品價格與需求量</title>
+  <desc id="description">價格由每杯十二元降至八元時，需求量由每星期三杯增至四杯，沿同一條向下傾斜的需求曲線由甲移至乙。</desc>
+  <rect width="900" height="500" fill="#ffffff"/>
+  <g font-family="PingFang TC, Microsoft JhengHei, sans-serif" fill="#18334c">
+    <text x="450" y="35" text-anchor="middle" font-size="25" font-weight="bold">個別需求：其他因素不變</text>
+    <text x="100" y="73" font-size="19">價格（元／杯）</text>
+    <text x="640" y="422" font-size="19">需求量（杯／星期）</text>
+    <text x="155" y="405" font-size="17">0</text>
+  </g>
+  <g stroke="#18334c" stroke-width="2.5" fill="none">
+    <path d="M180 75 V380 H680"/>
+    <path d="M180 75 l-7 12 M180 75 l7 12 M680 380 l-12 -7 M680 380 l-12 7"/>
+  </g>
+  <g stroke="#b6c4ce" stroke-width="1.5" stroke-dasharray="6 5" fill="none">
+    <path d="M180 236 H420 V380 M180 284 H500 V380"/>
+  </g>
+  <g fill="#18334c" font-family="PingFang TC, Microsoft JhengHei, sans-serif" font-size="18">
+    <text x="142" y="242">12</text>
+    <text x="151" y="290">8</text>
+    <text x="414" y="405">3</text>
+    <text x="494" y="405">4</text>
+  </g>
+  <path d="M260 140 L580 332" stroke="#167c91" stroke-width="4" fill="none"/>
+  <path d="M446 252 L474 269 M474 269 l-12 -2 M474 269 l-6 -11" stroke="#b45125" stroke-width="3" fill="none"/>
+  <circle cx="420" cy="236" r="6" fill="#167c91"/>
+  <circle cx="500" cy="284" r="6" fill="#167c91"/>
+  <g fill="#18334c" font-family="PingFang TC, Microsoft JhengHei, sans-serif" font-size="20">
+    <text x="428" y="226">甲</text>
+    <text x="508" y="276">乙</text>
+    <text x="590" y="337">D</text>
+    <text x="600" y="190" font-size="18">價格下降：</text>
+    <text x="600" y="220" font-size="18">沿 D 由甲移至乙</text>
+    <text x="600" y="250" font-size="18">需求量增加</text>
+  </g>
+  <text x="450" y="465" text-anchor="middle" font-family="PingFang TC, Microsoft JhengHei, sans-serif" font-size="18" fill="#18334c">甲、乙是同一條需求曲線上的不同組合；不是整條曲線移動。</text>
+</svg>
