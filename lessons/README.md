@@ -2,6 +2,8 @@
 
 每課一個以 syllabus 課題命名的獨立資料夾，例如 `topic-04-production-factors-scale/`。同一課題分多課時，在課題名稱後加上子題焦點，例如 `topic-05-short-run-production/` 和 `topic-05-short-run-costs/`。每課約 90 分鐘，按概念難度安排範圍；不能為了把一個 syllabus 大單元塞進一課而犧牲練習。建立：
 
+Topic 2 的子題資料夾另以兩位數標示建議教學次序（例如 `topic-02-01-individual-demand/`）；次序按課程總覽調整，不代表已授課。
+
 - `student-pack.md` — 繁體中文、學生可讀的課堂摘要與練習，適合匯出 PDF。
 - `tutor-guide.md` — 約 90 分鐘導師教案、講解提示，以及學生講義每題的完整答案與評分點。
 - `metadata.md` — 進度、來源和題庫/歷屆試題參照。

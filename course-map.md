@@ -25,19 +25,19 @@
 
 | 課堂 | 教材狀態 | 待跟進 |
 |---|---|---|
-| [需求定律與個別需求](./lessons/topic-02-individual-demand/metadata.md) | 待導師檢查；尚未授課 | 核對屆別及校內進度；課後檢查讀表、沿曲線移動和計算單位 |
-| [個別需求改變與市場需求](./lessons/topic-02-demand-shifts-market/metadata.md) | 草稿；尚未授課 | 練習移位、相關物品與同價橫向相加 |
-| [全價格與相對價格](./lessons/topic-02-full-relative-price/metadata.md) | 草稿；尚未授課 | 逐步比較全價格及定額費的相對價格 |
-| [個別供應與市場供應](./lessons/topic-02-supply-market/metadata.md) | 草稿；尚未授課 | 核對聯合／競爭性供應及市場加總 |
-| [市場均衡與價格調整](./lessons/topic-02-market-equilibrium/metadata.md) | 草稿；尚未授課 | 練習讀表、短缺／過剩及圖像 |
-| [需求及供應改變與均衡](./lessons/topic-02-equilibrium-changes/metadata.md) | 草稿；尚未授課 | 比較單一及同時移動，不確定不等於不變 |
-| [盈餘與價格功能](./lessons/topic-02-surplus-price-functions/metadata.md) | 草稿；尚未授課 | 標示兩種盈餘及解釋配給／資源分配 |
-| [需求價格弧彈性](./lessons/topic-02-demand-elasticity/metadata.md) | 草稿；尚未授課 | 鞏固中點法、總收入及影響因素 |
-| [供應價格弧彈性](./lessons/topic-02-supply-elasticity/metadata.md) | 草稿；尚未授課 | 鞏固中點法及供應調整因素 |
-| [價格上限與下限](./lessons/topic-02-price-controls/metadata.md) | 草稿；尚未授課 | 練習交易量、盈餘與配給假設 |
-| [配額](./lessons/topic-02-quantity-quota/metadata.md) | 草稿；尚未授課 | 練習折曲供應、盈餘及質素的條件 |
-| [從量稅](./lessons/topic-02-unit-tax/metadata.md) | 草稿；尚未授課 | 分辨兩個價格、稅負、稅收及盈餘 |
-| [從量津貼](./lessons/topic-02-unit-subsidy/metadata.md) | 草稿；尚未授課 | 分辨價格利益、政府支出及盈餘增加 |
+| [需求定律與個別需求](./lessons/topic-02-01-individual-demand/metadata.md) | 待導師檢查；尚未授課 | 核對屆別及校內進度；課後檢查讀表、沿曲線移動和計算單位 |
+| [個別需求改變與市場需求](./lessons/topic-02-02-demand-shifts-market/metadata.md) | 草稿；尚未授課 | 練習移位、相關物品與同價橫向相加 |
+| [全價格與相對價格](./lessons/topic-02-03-full-relative-price/metadata.md) | 草稿；尚未授課 | 逐步比較全價格及定額費的相對價格 |
+| [個別供應與市場供應](./lessons/topic-02-04-supply-market/metadata.md) | 草稿；尚未授課 | 核對聯合／競爭性供應及市場加總 |
+| [市場均衡與價格調整](./lessons/topic-02-05-market-equilibrium/metadata.md) | 草稿；尚未授課 | 練習讀表、短缺／過剩及圖像 |
+| [需求及供應改變與均衡](./lessons/topic-02-06-equilibrium-changes/metadata.md) | 草稿；尚未授課 | 比較單一及同時移動，不確定不等於不變 |
+| [盈餘與價格功能](./lessons/topic-02-07-surplus-price-functions/metadata.md) | 草稿；尚未授課 | 標示兩種盈餘及解釋配給／資源分配 |
+| [需求價格弧彈性](./lessons/topic-02-08-demand-elasticity/metadata.md) | 草稿；尚未授課 | 鞏固中點法、總收入及影響因素 |
+| [供應價格弧彈性](./lessons/topic-02-09-supply-elasticity/metadata.md) | 草稿；尚未授課 | 鞏固中點法及供應調整因素 |
+| [價格上限與下限](./lessons/topic-02-10-price-controls/metadata.md) | 草稿；尚未授課 | 練習交易量、盈餘與配給假設 |
+| [配額](./lessons/topic-02-11-quantity-quota/metadata.md) | 草稿；尚未授課 | 練習折曲供應、盈餘及質素的條件 |
+| [從量稅](./lessons/topic-02-12-unit-tax/metadata.md) | 草稿；尚未授課 | 分辨兩個價格、稅負、稅收及盈餘 |
+| [從量津貼](./lessons/topic-02-13-unit-subsidy/metadata.md) | 草稿；尚未授課 | 分辨價格利益、政府支出及盈餘增加 |
 
 ### 主修 C 子題覆蓋（2025 更新版）
 
@@ -45,20 +45,20 @@
 
 | 學習要點 | 備課位置；狀態 |
 |---|---|
-| 需求定律；自身價格、其他因素不變、個別需求表／曲線、需求量改變 | [個別需求](./lessons/topic-02-individual-demand/student-pack.md)；已備，尚未確認授課 |
-| 全價格、相對價格、定額費用情境 | [全價格與相對價格](./lessons/topic-02-full-relative-price/student-pack.md)；草稿 |
-| 需求改變、替代／輔助品、優等／劣等物品、收入、預期及天氣 | [需求改變與市場需求](./lessons/topic-02-demand-shifts-market/student-pack.md)；草稿 |
-| 市場需求：同價橫向總和及消費者數目等因素 | [需求改變與市場需求](./lessons/topic-02-demand-shifts-market/student-pack.md)；草稿 |
-| 供應定律、個別供應表、供應量／供應改變、成本、科技、預期、天氣、相關物品、聯合／競爭性供應 | [供應](./lessons/topic-02-supply-market/student-pack.md)；草稿 |
-| 市場供應：同價橫向總和及賣家數目等因素 | [供應](./lessons/topic-02-supply-market/student-pack.md)；草稿 |
-| 均衡定義、表及圖中的價格與數量、需求和／或供應改變 | [均衡](./lessons/topic-02-market-equilibrium/student-pack.md)、[均衡改變](./lessons/topic-02-equilibrium-changes/student-pack.md)；草稿 |
-| 願付代價／邊際利益、最低供應價格／邊際成本、消費者及生產者盈餘、圖示 | [盈餘與價格功能](./lessons/topic-02-surplus-price-functions/student-pack.md)；草稿 |
-| 固定貨量配給、相對價格及資源分配 | [盈餘與價格功能](./lessons/topic-02-surplus-price-functions/student-pack.md)；草稿 |
-| 需求弧彈性、總收入、價格範圍及各決定因素 | [需求彈性](./lessons/topic-02-demand-elasticity/student-pack.md)；草稿 |
-| 供應弧彈性、要素流動性、生產靈活性及時間 | [供應彈性](./lessons/topic-02-supply-elasticity/student-pack.md)；草稿 |
-| 有效價格上限／下限：名義價格、交易量、盈餘 | [價格管制](./lessons/topic-02-price-controls/student-pack.md)；草稿 |
-| 有效配額、折曲供應、價格、交易量、盈餘及質素 | [配額](./lessons/topic-02-quantity-quota/student-pack.md)；草稿 |
-| 從量稅／津貼：兩方價格、交易量、盈餘、負擔／利益分配及彈性 | [從量稅](./lessons/topic-02-unit-tax/student-pack.md)、[從量津貼](./lessons/topic-02-unit-subsidy/student-pack.md)；草稿 |
+| 需求定律；自身價格、其他因素不變、個別需求表／曲線、需求量改變 | [個別需求](./lessons/topic-02-01-individual-demand/student-pack.md)；已備，尚未確認授課 |
+| 全價格、相對價格、定額費用情境 | [全價格與相對價格](./lessons/topic-02-03-full-relative-price/student-pack.md)；草稿 |
+| 需求改變、替代／輔助品、優等／劣等物品、收入、預期及天氣 | [需求改變與市場需求](./lessons/topic-02-02-demand-shifts-market/student-pack.md)；草稿 |
+| 市場需求：同價橫向總和及消費者數目等因素 | [需求改變與市場需求](./lessons/topic-02-02-demand-shifts-market/student-pack.md)；草稿 |
+| 供應定律、個別供應表、供應量／供應改變、成本、科技、預期、天氣、相關物品、聯合／競爭性供應 | [供應](./lessons/topic-02-04-supply-market/student-pack.md)；草稿 |
+| 市場供應：同價橫向總和及賣家數目等因素 | [供應](./lessons/topic-02-04-supply-market/student-pack.md)；草稿 |
+| 均衡定義、表及圖中的價格與數量、需求和／或供應改變 | [均衡](./lessons/topic-02-05-market-equilibrium/student-pack.md)、[均衡改變](./lessons/topic-02-06-equilibrium-changes/student-pack.md)；草稿 |
+| 願付代價／邊際利益、最低供應價格／邊際成本、消費者及生產者盈餘、圖示 | [盈餘與價格功能](./lessons/topic-02-07-surplus-price-functions/student-pack.md)；草稿 |
+| 固定貨量配給、相對價格及資源分配 | [盈餘與價格功能](./lessons/topic-02-07-surplus-price-functions/student-pack.md)；草稿 |
+| 需求弧彈性、總收入、價格範圍及各決定因素 | [需求彈性](./lessons/topic-02-08-demand-elasticity/student-pack.md)；草稿 |
+| 供應弧彈性、要素流動性、生產靈活性及時間 | [供應彈性](./lessons/topic-02-09-supply-elasticity/student-pack.md)；草稿 |
+| 有效價格上限／下限：名義價格、交易量、盈餘 | [價格管制](./lessons/topic-02-10-price-controls/student-pack.md)；草稿 |
+| 有效配額、折曲供應、價格、交易量、盈餘及質素 | [配額](./lessons/topic-02-11-quantity-quota/student-pack.md)；草稿 |
+| 從量稅／津貼：兩方價格、交易量、盈餘、負擔／利益分配及彈性 | [從量稅](./lessons/topic-02-12-unit-tax/student-pack.md)、[從量津貼](./lessons/topic-02-13-unit-subsidy/student-pack.md)；草稿 |
 
 範圍界線：不要求吉芬物品、點彈性、交叉彈性、收入彈性、效用／等優曲線或以圖分析資源分配；進口配額對小型開放經濟留待課題 J。各課仍須按學生實際進度和適用文件確認。
 
